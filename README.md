@@ -1,4 +1,4 @@
-# 🎧 Headphones E-Commerce Landing Page
+# 🎧 Headphones E-Commerce Landing Page.
 
 > **A modern, responsive, and visually dynamic product landing page designed for premium audio equipment.**
 
