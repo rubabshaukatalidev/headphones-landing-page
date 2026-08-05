@@ -46,7 +46,7 @@ This project is a clean, conversion-focused e-commerce product page tailored for
 
 ---
 
-## 📁 Project Structure
+## 📁 Project Structure....
 
 ```text
 headphones-project/
