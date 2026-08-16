@@ -40,7 +40,7 @@ This project is a clean, conversion-focused e-commerce product page tailored for
 | Layer | Technology |
 | :--- | :--- |
 | **Structure** | HTML5 |
-| **Styling** | CSS3 (Flexbox & Responsive Grid) |
+| **Styling** | CSS3 (Flexbox & Responsive ) |
 | **Logic** | JavaScript (ES6+) |
 | **Version Control** | Git & GitHub |
 
